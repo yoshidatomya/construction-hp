@@ -109,7 +109,7 @@ a{color:inherit;text-decoration:none}
 .safe p{font-size:14.5px;color:#c9ccd0}
 
 /* works */
-.works{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:8px}
+.works{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;grid-auto-flow:dense;gap:8px}
 .works figure{position:relative;overflow:hidden;background:#ddd}
 .works figure.l{grid-column:span 2;grid-row:span 2}
 .works figure.t{grid-row:span 2}
