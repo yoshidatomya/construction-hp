@@ -342,3 +342,6 @@ form button{width:100%;cursor:pointer;font-family:inherit}
 .movies figure{position:relative;margin:0;width:min(300px,44vw);aspect-ratio:9/16;overflow:hidden;background:#111}
 .movies video{width:100%;height:100%;object-fit:cover;display:block}
 .movies figcaption{position:absolute;left:0;bottom:0;background:rgba(22,25,29,.82);color:#fff;font-size:12.5px;padding:6px 12px;letter-spacing:.08em}
+.facts dd small.b{display:block;margin:6px 0 0;letter-spacing:.06em}
+.facts dd.sm{font-size:24px;line-height:1.45}
+@media(max-width:860px){.facts dd.sm{font-size:19px}}
