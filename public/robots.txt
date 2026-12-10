@@ -5,4 +5,4 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://kengumi.jp/sitemap.xml
+Sitemap: https://www.kengumi.jp/sitemap.xml
