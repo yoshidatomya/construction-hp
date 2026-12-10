@@ -323,3 +323,17 @@ form button{width:100%;cursor:pointer;font-family:inherit}
   .stmt .wrap{padding-top:90px;padding-bottom:90px}
   .stmt .copy{font-size:24px}
 }
+
+/* works river (2段で流れる) */
+.river{display:grid;gap:10px;margin:0 calc(-1*max(5vw,18px));overflow:hidden}
+.rw{overflow:hidden}
+.tr{display:flex;gap:10px;width:max-content;animation:kgrv 70s linear infinite}
+.rw.rev .tr{animation-direction:reverse;animation-duration:80s}
+.river:hover .tr{animation-play-state:paused}
+.tr figure{flex:none;margin:0;position:relative;overflow:hidden;width:clamp(220px,26vw,360px);aspect-ratio:4/3;background:#ddd}
+.tr img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.tr figure:hover img{transform:scale(1.06)}
+.tr figcaption{position:absolute;left:0;bottom:0;background:rgba(22,25,29,.82);color:#fff;font-size:12.5px;padding:6px 12px;letter-spacing:.08em}
+@keyframes kgrv{to{transform:translateX(calc(-50% - 5px))}}
+@media(max-width:860px){.tr figure{width:62vw}}
+@media(prefers-reduced-motion:reduce){.tr{animation:none}.rw{overflow-x:auto}}
